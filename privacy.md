@@ -1,6 +1,6 @@
 # LifeNotes privacy policy
 
-**What it stores.** On your device, LifeNotes keeps your notes, with their text, formatting, checklists and the time each was made, and your labels.
+**What it stores.** On your device, LifeNotes keeps your notes, with their text, formatting, checklists and the times each was made and last edited, and your labels.
 
 **Google Drive.** If you connect Google Drive, LifeNotes saves a copy of your notes and labels in a hidden folder in your own Drive, to keep them safe and share them between your devices. It uses Google's permission for that folder only and can't see your other files. LifeNotes' use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
@@ -10,4 +10,4 @@
 
 **Contact:** [github.com/majkowska](https://github.com/majkowska)
 
-*Last updated 3 December 2026.*
+*Last updated 5 December 2026.*
